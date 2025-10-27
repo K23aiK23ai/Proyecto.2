@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aroma del Campo - Inicio</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --clr-bg: #f5efe6;
+    --clr-text: #5c432b;
+    --clr-title: #3e2f1f;
+    --clr-btn: #b28b67;
+    --clr-btn-hover: #d9c3a5;
+    --ff-title: "Playfair Display", serif;
+    --ff-text: "Lato", sans-serif;
+}
+
+/* Reset y globales */
+* {margin:0;padding:0;box-sizing:border-box;}
+body {
+    font-family: var(--ff-text);
+    color: var(--clr-text);
+    background: var(--clr-bg);
+    line-height:1.8;
+}
+h1,h2,h3 {
+    font-family: var(--ff-title);
+    color: var(--clr-title);
+    margin-bottom:1rem;
+}
+p { margin-bottom:1.2rem; }
+a { text-decoration:none; color:inherit; }
+
+/* Header */
+header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 2rem;
+    background:var(--clr-btn);
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+header .logo { height:60px; transition: transform 0.3s; }
+header .logo:hover { transform: scale(1.1) rotate(5deg); }
+nav ul { list-style:none; display:flex; gap:1.5rem; }
+nav ul li a {
+    padding:0.5rem 1rem;
+    border-radius:5px;
+    transition:0.3s;
+    font-weight:500;
+    color:white;
+}
+nav ul li a:hover { background: rgba(255,255,255,0.2); transform: translateY(-2px); }
+nav button { display:none; background:none; border:none; color:white; font-size:1.8rem; cursor:pointer; }
+
+/* Hero */
+.hero {
+    text-align:center;
+    padding:6rem 1rem;
+    background: linear-gradient(rgba(245,239,230,0.85), rgba(245,239,230,0.85)), url('hero-cafe.jpg') center/cover no-repeat;
+}
+.hero h2 { font-size:3rem; margin-bottom:1rem; font-weight:700; }
+.hero p { max-width:700px; margin:0 auto 2rem; font-size:1.2rem; color:#4f3a28; }
+.btn {
+    background: var(--clr-btn);
+    padding:0.8rem 2rem;
+    border-radius:5px;
+    font-weight:bold;
+    font-family: var(--ff-title);
+    transition:0.4s;
+    display:inline-block;
+    color:white;
+}
+.btn:hover { background: var(--clr-btn-hover); transform: scale(1.05); }
+
+/* Secciones generales */
+section { padding:4rem 1rem; text-align:center; }
+.about p, .mision-vision p { max-width:800px; margin:auto; font-size:1.1rem; line-height:1.7; }
+
+/* Misión y visión */
+.mision-vision { background:#efe6dc; }
+.mision-vision .item {
+    max-width:700px;
+    margin:2rem auto;
+    text-align:left;
+    background:white;
+    padding:2rem;
+    border-radius:12px;
+    box-shadow:0 6px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+.mision-vision .item:hover { transform: translateY(-5px); }
+
+/* Footer */
+footer { text-align:center; padding:2rem 1rem; background: var(--clr-btn); color:white; font-size:0.9rem; }
+
+/* Responsive */
+@media(max-width:768px){
+    header{flex-direction:column; align-items:flex-start;}
+    nav ul{flex-direction:column; width:100%; display:none; margin-top:0.5rem;}
+    nav ul.show{display:flex;}
+    nav button{display:block; margin-top:0.5rem;}
+    .hero h2 {font-size:2.2rem;}
+    .hero p {font-size:1rem;}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div style="display:flex;align-items:center;gap:1rem;">
+        <img src="logo.jpeg" alt="Logo Aroma del Campo" class="logo">
+        <h1>Aroma del Campo</h1>
+    </div>
+    <nav>
+        <button id="menu-toggle">☰ Menú</button>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="Acerca de.html">Acerca</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero principal -->
+<section class="hero">
+    <h2>Descubre el sabor auténtico del café</h2>
+    <p>En Aroma del Campo llevamos lo mejor de nuestros campos directamente a tu taza. Inspirados en la riqueza de Costa Rica, ofrecemos una experiencia cafetera única y memorable.</p>
+    <a href="menu.html" class="btn">Ver nuestro menú</a>
+</section>
+
+<!-- Sobre la cafetería -->
+<section class="about">
+    <h2>Sobre Aroma del Campo</h2>
+    <p>Nuestra cafetería está inspirada en la belleza natural de Costa Rica, donde los cafetales crecen entre montañas y volcanes. Cada grano que utilizamos es seleccionado cuidadosamente para ofrecer un café fresco, aromático y lleno de sabor.</p>
+    <p>Promovemos la cultura del café de calidad y el consumo responsable, apoyando a productores locales y manteniendo técnicas tradicionales que resaltan el aroma y cuerpo de cada grano.</p>
+</section>
+
+<!-- Misión y visión -->
+<section class="mision-vision">
+    <h2>Misión y Visión</h2>
+    <div class="item">
+        <h3>Misión</h3>
+        <p>Brindar a nuestros clientes una experiencia cafetera única, ofreciendo productos de alta calidad, postres artesanales y fomentando la cultura del café costarricense, mientras apoyamos a los productores locales y promovemos prácticas sostenibles.</p>
+    </div>
+    <div class="item">
+        <h3>Visión</h3>
+        <p>Convertirnos en la cafetería líder en Costa Rica, reconocida por la excelencia de nuestros cafés y postres, la innovación en nuestros productos y el compromiso con la sostenibilidad y el bienestar de la comunidad cafetera.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Evony López - Colegio Técnico Cañas</p>
+</footer>
+
+<script>
+const toggleBtn = document.getElementById('menu-toggle');
+const nav = document.querySelector('nav ul');
+toggleBtn.addEventListener('click', ()=> nav.classList.toggle('show'));
+</script>
+
+</body>
+</html>

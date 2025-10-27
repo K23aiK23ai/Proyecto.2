@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aroma del Campo - Menú</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --clr-bg:#fff8f0;
+    --clr-text:#4b3621;
+    --clr-title:#3c2f20;
+    --clr-accent:#c28f63;
+    --clr-accent-hover:#e2c1a0;
+    --clr-card-bg:#fff2e6;
+    --ff-title:"Playfair Display",serif;
+    --ff-text:"Lato",sans-serif;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    font-family:var(--ff-text);
+    color:var(--clr-text);
+    background:var(--clr-bg);
+    line-height:1.8;
+    scroll-behavior:smooth;
+}
+
+h1,h2,h3{
+    font-family:var(--ff-title);
+    color:var(--clr-title);
+    margin-bottom:1rem;
+    letter-spacing:0.5px;
+}
+p{margin-bottom:1.3rem; color:#5c432b;}
+a{text-decoration:none;color:inherit;}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 2rem;
+    background: linear-gradient(135deg, var(--clr-accent), var(--clr-accent-hover));
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+header .logo{
+    height:60px;
+    transition:transform 0.3s ease;
+    border-radius:8px;
+}
+header .logo:hover{transform:scale(1.08) rotate(4deg);}
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:1.5rem;
+}
+nav ul li a{
+    padding:0.5rem 1rem;
+    border-radius:6px;
+    font-weight:500;
+    transition:0.3s;
+    color:white;
+}
+nav ul li a:hover{
+    background:rgba(255,255,255,0.25);
+    transform:translateY(-2px);
+}
+nav button{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:1.8rem;
+    cursor:pointer;
+}
+
+/* MENÚ */
+.menu-section {
+    padding:4rem 1rem;
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+}
+.menu-section h2 { margin-bottom:1rem; }
+.menu-section p { max-width:800px; margin: 0 auto 2rem; font-size:1.1rem; }
+
+/* GALERÍA DE PRODUCTOS */
+.menu-gallery {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:2rem;
+    margin-top:2rem;
+}
+.menu-card {
+    background:var(--clr-card-bg);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor:pointer;
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow:0 12px 25px rgba(0,0,0,0.15);
+}
+.menu-card img{
+    width:100%;
+    display:block;
+    border-bottom:3px solid var(--clr-accent);
+}
+.menu-card h3{
+    padding:1rem 1rem 0.5rem 1rem;
+    font-size:1.2rem;
+    color:var(--clr-title);
+}
+.menu-card p{
+    padding:0 1rem 1rem 1rem;
+    font-size:0.95rem;
+    color:#5c432b;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:2rem 1rem;
+    background: linear-gradient(135deg, var(--clr-accent-hover), var(--clr-accent));
+    color:white;
+    font-size:0.95rem;
+    letter-spacing:0.5px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header{flex-direction:column;align-items:flex-start;}
+    nav ul{flex-direction:column;width:100%;display:none;margin-top:0.5rem;}
+    nav ul.show{display:flex;}
+    nav button{display:block;margin-top:0.5rem;}
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div style="display:flex;align-items:center;gap:1rem;">
+        <img src="logo.jpeg" alt="Logo Aroma del Campo" class="logo">
+        <h1>Aroma del Campo</h1>
+    </div>
+    <nav>
+        <button id="menu-toggle">☰ Menú</button>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="acerca de.html">Acerca</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="menu-section">
+    <h2>Menú de Aroma del Campo</h2>
+    <p>Descubre nuestras deliciosas opciones de café y repostería artesanal. Cada producto está hecho con ingredientes frescos y locales, garantizando una experiencia auténtica costarricense.</p>
+
+    <div class="menu-gallery">
+        <div class="menu-card">
+            <img src="cafe frio.jpg" alt="Café frío">
+            <h3>Café frío</h3>
+            <p>Refrescante café frío, ideal para disfrutar en un día soleado.</p>
+        </div>
+        <div class="menu-card">
+            <img src="queuqe.jpg" alt="Queque seco">
+            <h3>Queque seco</h3>
+            <p>Queque suave y esponjoso, hecho con ingredientes locales y un toque de tradición costarricense.</p>
+        </div>
+        <div class="menu-card">
+            <img src="capuchino.jpg" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Café espresso con espuma de leche cremosa, coronado con un toque de cacao en polvo.</p>
+        </div>
+        <div class="menu-card">
+            <img src="chorreadas.jpg" alt="Chorreadas">
+            <h3>Chorreadas</h3>
+            <p>Tortillas dulces de maíz fresco, perfectas para acompañar tu café de la mañana.</p>
+        </div>
+        <div class="menu-card">
+            <img src="cafe1.jpg" alt="Café latte">
+            <h3>Café negro</h3>
+            <p> Cafe negro .</p>
+        </div>
+        <div class="menu-card">
+            <img src="empanadas.jpg" alt="Empanadas">
+            <h3>Empanadas</h3>
+            <p>Empanadas horneadas con rellenos frescos y sabrosos, perfectas para cualquier momento del día.</p>
+        </div>
+        <div class="menu-card">
+            <img src="expreso con panna.jpg" alt="Espresso con panna">
+            <h3>Espresso con panna</h3>
+            <p>Espresso intenso servido con crema batida, ideal para los amantes del café fuerte y delicado.</p>
+        </div>
+        <div class="menu-card">
+            <img src="pastel.jpg" alt="Pastel tres leches">
+            <h3>Pastel tres leches</h3>
+            <p>Clásico pastel bañado en tres tipos de leche, con textura húmeda y dulce que enamora el paladar.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Evony López - Colegio Técnico Cañas</p>
+</footer>
+
+<script>
+const toggleBtn=document.getElementById('menu-toggle');
+const nav=document.querySelector('nav ul');
+toggleBtn.addEventListener('click',()=>{nav.classList.toggle('show');});
+</script>
+
+</body>
+</html>
